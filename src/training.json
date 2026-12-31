@@ -1,0 +1,1425 @@
+[
+  {
+    "id": "instrumentation-januari-2027",
+    "title": "Dasar Instrumentasi & Kontrol Industri Manufaktur",
+    "short": "Instrumentasi",
+    "field": 1,
+    "topic": 0,
+    "month": "2027-01",
+    "sessions": [
+      {
+        "date": "2027-01-18",
+        "time": "19.30–21.30"
+      },
+      {
+        "date": "2027-01-19",
+        "time": "19.30–21.30"
+      },
+      {
+        "date": "2027-01-21",
+        "time": "19.30–21.30"
+      }
+    ],
+    "description": "Saat sensor mendeteksi benda di jalur produksi, bagaimana PLC menerima sinyalnya? Pelajari cara membaca datasheet dan menelusuri sinyal lewat wiring diagram bersama Evan Prapanca, Senior Instrument and Control Engineer. 3 sesi live Zoom • 6 jam • Rekaman bisa diakses selamanya.",
+    "teachers": "Evan Prapanca",
+    "material": [
+      "Basic Industrial Automation Concept",
+      "Control System Hierarchy",
+      "Control System Level 0 Element (Measuring Devices)",
+      "Control System Level 1 Element (Logic Solver)",
+      "Control System Level 2 Element (Process Computer)",
+      "Introducing Discrete Process Measurement (Switches)",
+      "Proximity & Photo Sensor",
+      "Discrete Digital Input (Sinking & Sourcing)",
+      "Instrument Installation Best Practice"
+    ],
+    "price": 599000,
+    "benefits": [
+      "3 sesi live Zoom (6 jam)",
+      "Akses rekaman dan materi selamanya",
+      "Contoh datasheet dan wiring diagram",
+      "Sertifikat pelatihan",
+      "Konsultasi seumur hidup",
+      "Portofolio proyek"
+    ],
+    "link": "https://goakal.com/belajar-elektro/instrumentation-januari-2027/5tlmk/apply"
+  },
+  {
+    "id": "plts-januari-2027",
+    "title": "Belajar Sistem PLTS On-Grid: Dari Dasar sampai Studi Kasus",
+    "short": "PLTS On-Grid",
+    "field": 4,
+    "topic": 1,
+    "month": "2027-01",
+    "sessions": [
+      {
+        "date": "2027-01-08",
+        "time": "19.30"
+      },
+      {
+        "date": "2027-01-09",
+        "time": "19.30"
+      },
+      {
+        "date": "2027-01-10",
+        "time": "09.00"
+      }
+    ],
+    "description": "Training ini cocok untuk kamu yang ingin memahami implementasi energi surya secara real-case, mulai dari konsep hingga studi kasus menggunakan software PVSyst.",
+    "teachers": "Farhan Hafizh",
+    "material": [
+      "Introduction to Solar PV Plant System",
+      "Basic Concept and Principal of Solar PV Plant System",
+      "Components of Solar PV Plant System",
+      "Design of Solar PV Plant System",
+      "Study Case"
+    ],
+    "price": 599000,
+    "benefits": [
+      "Akses Training",
+      "Akses Recording Semua Sesi Training",
+      "Akses Materi Semua Sesi Training",
+      "Sertifikat Training",
+      "Excel Calculation"
+    ],
+    "link": "https://goakal.com/belajar-elektro/plts-januari-2027/7l0ap/apply"
+  },
+  {
+    "id": "plc-jan-2027",
+    "title": "Belajar Programming PLC Mitsubishi dengan GX Works2",
+    "short": "PLC GX Works2",
+    "field": 1,
+    "topic": 2,
+    "month": "2027-01",
+    "sessions": [
+      {
+        "date": "2027-01-25",
+        "time": "19.30"
+      },
+      {
+        "date": "2027-01-26",
+        "time": "19.30"
+      },
+      {
+        "date": "2027-01-28",
+        "time": "19.30"
+      }
+    ],
+    "description": "Bisa mengikuti tutorial, tapi masih bingung membuat program PLC sendiri? Belajar menyusun Ladder Logic, menguji program lewat simulasi, dan mencari penyebab kesalahan",
+    "teachers": "Aldo Rahmad Ageng",
+    "material": [
+      "1. Mengenal PLC dan cara kerjanya",
+      "2. Bagian PLC dan tugasnya",
+      "3. Membaca dan membuat Ladder Logic",
+      "4. Menentukan kapan mesin boleh bekerja",
+      "5. Mengatur waktu dan menghitung kejadian",
+      "6. Mencari penyebab program tidak berjalan sesuai rencana",
+      "7. Membuat dan menguji program di GX Works2"
+    ],
+    "price": 599000,
+    "benefits": [
+      "3 sesi live Zoom",
+      "File simulasi PLC Mitsubishi",
+      "Akses materi dan rekaman selamanya",
+      "Grup diskusi peserta",
+      "Sertifikat pelatihan"
+    ],
+    "link": "https://goakal.com/belajar-elektro/plc-jan-2027/ukunu/apply"
+  },
+  {
+    "id": "switchgeardes2026",
+    "title": "Belajar Commissioning, Testing & Maintenance Switchgear",
+    "short": "Switchgear",
+    "field": 3,
+    "topic": 3,
+    "month": "2026-12",
+    "sessions": [
+      {
+        "date": "2026-12-26",
+        "time": "09.00"
+      },
+      {
+        "date": "2026-12-27",
+        "time": "09.00"
+      }
+    ],
+    "description": "Pelajari apa yang diperiksa saat commissioning switchgear, cara membaca hasil pengujian, dan dasar perawatan preventif.",
+    "teachers": "Nailul Falah",
+    "material": [],
+    "price": 599000,
+    "benefits": [
+      "Modul Belajar",
+      "Akses materi dan rekaman selamanya",
+      "Certificate of Completion",
+      "Networking with Expert",
+      "Lifetime Consultation",
+      "Maintenance Sheet",
+      "Portofolio proyek"
+    ],
+    "link": "https://goakal.com/belajar-elektro/switchgeardes2026/zobgv/apply"
+  },
+  {
+    "id": "mep-desember-2026",
+    "title": "Dari Trafo sampai Beban: Paham Sistem Listrik Gedung",
+    "short": "Listrik Gedung",
+    "field": 2,
+    "topic": 4,
+    "month": "2026-12",
+    "sessions": [
+      {
+        "date": "2026-12-19",
+        "time": "09.00"
+      },
+      {
+        "date": "2026-12-20",
+        "time": "09.00"
+      }
+    ],
+    "description": "Kelas 2 hari memahami alur listrik gedung dari trafo sampai beban: panel distribusi, proteksi, genset/ATS, UPS, harmonisa, dan troubleshooting. Fokus membaca SLD, bukan menggambar CAD.",
+    "teachers": "Edi Patti Sangadji",
+    "material": [],
+    "price": 599000,
+    "benefits": [
+      "Modul & slide materi (PDF)",
+      "Lifetime access materi + rekaman sesi",
+      "Certificate of Completion",
+      "Networking & sesi tanya jawab dengan praktisi MEP",
+      "Lifetime consultation",
+      "Studi kasus SLD & troubleshooting sistem listrik gedung",
+      "Template perhitungan beban (kW, kVA, Ampere)"
+    ],
+    "link": "https://goakal.com/belajar-elektro/mep-desember-2026/1wv54/apply"
+  },
+  {
+    "id": "etap-desember-2026",
+    "title": "Dari Simulasi ke Keputusan: Analisa Sistem Tenaga Pakai ETAP",
+    "short": "Analisis ETAP",
+    "field": 0,
+    "topic": 5,
+    "month": "2026-12",
+    "sessions": [
+      {
+        "date": "2026-12-17",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-12-18",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-12-19",
+        "time": "13.00"
+      },
+      {
+        "date": "2026-12-20",
+        "time": "13.00"
+      }
+    ],
+    "description": "Kuasai load flow, short circuit, dan motor starting analysis di ETAP: dari membuat model single line diagram sampai membaca hasil simulasi jadi keputusan engineering.",
+    "teachers": "Robby Hirmawan",
+    "material": [],
+    "price": 499000,
+    "benefits": [
+      "Modul & slide materi (PDF)",
+      "File simulasi ETAP + studi kasus",
+      "Lifetime access materi + rekaman sesi",
+      "Certificate of Completion",
+      "Networking & sesi tanya jawab dengan praktisi power system",
+      "Lifetime consultation",
+      "Project portfolio hasil analisa"
+    ],
+    "link": "https://goakal.com/belajar-elektro/etap-desember-2026/9aq0w/apply"
+  },
+  {
+    "id": "lightingdesign-desember-2026",
+    "title": "Belajar Lighting Design",
+    "short": "Lighting Design",
+    "field": 2,
+    "topic": 6,
+    "month": "2026-12",
+    "sessions": [
+      {
+        "date": "2026-12-19",
+        "time": "13.00"
+      },
+      {
+        "date": "2026-12-20",
+        "time": "13.00"
+      }
+    ],
+    "description": "Pelajari cara engineer industri menghitung estimasi menggunakan software dialux.",
+    "teachers": "Muhammad Ihsan",
+    "material": [],
+    "price": 599000,
+    "benefits": [
+      "Modul Belajar",
+      "Lifetime Access Materi & Record",
+      "Certificate of Competetence",
+      "Networking with Expert",
+      "Lifetime Consultation",
+      "Maintenance Sheet",
+      "Project Portofolio"
+    ],
+    "link": "https://goakal.com/belajar-elektro/lightingdesign-desember-2026/itpc1/apply"
+  },
+  {
+    "id": "panel-desember-2026",
+    "title": "Belajar Desain Panel Electrical",
+    "short": "Desain Panel",
+    "field": 2,
+    "topic": 7,
+    "month": "2026-12",
+    "sessions": [
+      {
+        "date": "2026-12-16",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-12-17",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-12-18",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-12-19",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-12-20",
+        "time": "19.30"
+      }
+    ],
+    "description": "Pelajari cara engineer industri menghitung estimasi, memilih komponen, membuat drawing, hingga approval panel sesuai kebutuhan proyek nyata.",
+    "teachers": "Mochamad Fi’ki Abdillah",
+    "material": [],
+    "price": 599000,
+    "benefits": [
+      "Modul Belajar",
+      "Lifetime Access Materi & Record",
+      "Certificate of Competetence",
+      "Networking with Expert",
+      "Lifetime Consultation",
+      "Maintenance Sheet",
+      "Project Portofolio"
+    ],
+    "link": "https://goakal.com/belajar-elektro/panel-desember-2026/dltpj/apply"
+  },
+  {
+    "id": "maintenance-nov-2026",
+    "title": "Masih Ragu Bagaimana Maintenance Trafo ?",
+    "short": "Transformator",
+    "field": 3,
+    "topic": 8,
+    "month": "2026-12",
+    "sessions": [
+      {
+        "date": "2026-12-05",
+        "time": "09.00"
+      },
+      {
+        "date": "2026-12-06",
+        "time": "09.00"
+      }
+    ],
+    "description": "Mau lebih siap Electrical Engineer? Ikuti Maintenance of Power Transformator untuk memahami basic, testing, dan maintenance tranformator sesuai standar project.",
+    "teachers": "Nailul Falah",
+    "material": [],
+    "price": 599000,
+    "benefits": [
+      "Modul Belajar",
+      "Lifetime Access Materi & Record",
+      "Certificate of Competetence",
+      "Networking with Expert",
+      "Lifetime Consultation",
+      "Maintenance Sheet",
+      "Project Portofolio"
+    ],
+    "link": "https://goakal.com/belajar-elektro/maintenance-nov-2026/xzx0m/apply"
+  },
+  {
+    "id": "powersystem-nov-2026",
+    "title": "Kuasai Proteksi Listrik, Naik Level Karier",
+    "short": "Proteksi Listrik",
+    "field": 0,
+    "topic": 9,
+    "month": "2026-11",
+    "sessions": [
+      {
+        "date": "2026-11-28",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-11-29",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-11-30",
+        "time": "19.30"
+      }
+    ],
+    "description": "Baik baru mulai karier atau sudah kerja bertahun-tahun, kuasai fundamental proteksi, simulasi gangguan, dan sizing relay & circuit breaker sesuai standar industri.",
+    "teachers": "Ir. Riki Khomarudin",
+    "material": [],
+    "price": 259000,
+    "benefits": [
+      "Modul Belajar",
+      "Lifetime Access Materi & Record",
+      "Certificate of Competetence",
+      "Networking with Expert",
+      "Lifetime Consultation",
+      "File Simulation"
+    ],
+    "link": "https://goakal.com/belajar-elektro/powersystem-nov-2026/37u7s/apply"
+  },
+  {
+    "id": "plcstudycaseusinggxworks-november-2026",
+    "title": "Kuasai PLC Study Case Using GX Works",
+    "short": "PLC GX Works2",
+    "field": 1,
+    "topic": 2,
+    "month": "2026-11",
+    "sessions": [
+      {
+        "date": "2026-11-03",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-11-04",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-11-06",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-11-09",
+        "time": "19.30"
+      }
+    ],
+    "description": "Belajar membuat Ladder Logic, simulasi PLC, hingga troubleshooting melalui studi kasus nyata bersama Automation Engineer.",
+    "teachers": "Aldo Rahmad Ageng",
+    "material": [],
+    "price": 599000,
+    "benefits": [
+      "Modul Belajar",
+      "Lifetime Access Materi & Record",
+      "Sertifikat",
+      "Maintenance Sheet",
+      "Networking with Expert",
+      "Lifetime Consultation",
+      "Project Portofolio"
+    ],
+    "link": "https://goakal.com/belajar-elektro/plcstudycaseusinggxworks-november-2026/5uo0h/apply"
+  },
+  {
+    "id": "plc-okt2026",
+    "title": "Kuasai PLC Study Case Using TIA Portal",
+    "short": "PLC TIA Portal",
+    "field": 1,
+    "topic": 10,
+    "month": "2026-11",
+    "sessions": [
+      {
+        "date": "2026-11-09",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-11-10",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-11-14",
+        "time": "09.00"
+      },
+      {
+        "date": "2026-11-15",
+        "time": "09.00"
+      }
+    ],
+    "description": "Belajar membuat Ladder Logic, simulasi PLC, hingga troubleshooting melalui studi kasus nyata bersama Automation Engineer.",
+    "teachers": "Muhammad Waladun S",
+    "material": [],
+    "price": 599000,
+    "benefits": [
+      "Modul Belajar ",
+      "Lifetime Access Materi & Record",
+      "Sertifikat",
+      "Maintenance Sheet",
+      "Networking with Expert",
+      "Lifetime Consultation"
+    ],
+    "link": "https://goakal.com/belajar-elektro/plc-okt2026/iirpb/apply"
+  },
+  {
+    "id": "sld-okt2026",
+    "title": "Belajar Single Line Diagram Kelistrikan",
+    "short": "Single Line Diagram",
+    "field": 2,
+    "topic": 11,
+    "month": "2026-10",
+    "sessions": [
+      {
+        "date": "2026-10-23",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-10-24",
+        "time": "09.00"
+      }
+    ],
+    "description": "Ingin jadi engineer kelistrikan andal? ⚡ Pelajari pembuatan dan pembacaan Single Line Diagram (SLD) sebagai dasar penting dalam desain dan analisis sistem kelistrikan industri!",
+    "teachers": "Ir. Riki Khomarudin",
+    "material": [],
+    "price": 599000,
+    "benefits": [
+      "Modul Belajar ",
+      "Lifetime Access Materi & Record",
+      "Certificate of Competetence",
+      "Networking with Expert",
+      "Lifetime Consultation",
+      "Maintenance Sheet",
+      "Project Portofolio"
+    ],
+    "link": "https://goakal.com/belajar-elektro/sld-okt2026/5zrli/apply"
+  },
+  {
+    "id": "panelokt2026",
+    "title": "Belajar Desain Panel Electrical",
+    "short": "Desain Panel",
+    "field": 2,
+    "topic": 7,
+    "month": "2026-10",
+    "sessions": [
+      {
+        "date": "2026-10-07",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-10-08",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-10-12",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-10-13",
+        "time": "19.30"
+      }
+    ],
+    "description": "Pelajari cara engineer industri menghitung estimasi, memilih komponen, membuat drawing, hingga approval panel sesuai kebutuhan proyek nyata.",
+    "teachers": "Mochamad Fi’ki Abdillah",
+    "material": [],
+    "price": 599000,
+    "benefits": [
+      "Modul Belajar",
+      "Lifetime Access Materi & Record",
+      "Certificate of Competetence",
+      "Networking with Expert",
+      "Lifetime Consultation",
+      "Maintenance Sheet",
+      "Project Portofolio"
+    ],
+    "link": "https://goakal.com/belajar-elektro/panelokt2026/pcu2q/apply"
+  },
+  {
+    "id": "etapinter-okt-2026",
+    "title": "Analisa Kelistrikan Standard Project Pakai ETAP",
+    "short": "Analisis ETAP",
+    "field": 0,
+    "topic": 5,
+    "month": "2026-10",
+    "sessions": [
+      {
+        "date": "2026-10-15",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-10-17",
+        "time": ""
+      },
+      {
+        "date": "2026-10-18",
+        "time": ""
+      },
+      {
+        "date": "2026-10-22",
+        "time": ""
+      },
+      {
+        "date": "2026-10-23",
+        "time": "19.30"
+      }
+    ],
+    "description": "Baik kamu mahasiswa, fresh graduate, atau sudah kerja tapi belum pernah pegang ETAP, kuasai load flow, short circuit, dan motor starting analysis dari nol sampai bisa bikin model sistem tenaga sendiri",
+    "teachers": "Assofa Maulana R",
+    "material": [],
+    "price": 499000,
+    "benefits": [
+      "Modul Belajar ",
+      "Lifetime Access Materi & Record",
+      "Certificate of Competetence",
+      "Networking with Expert",
+      "Lifetime Consultation",
+      "File Simulasi",
+      "Project Portofolio"
+    ],
+    "link": "https://goakal.com/belajar-elektro/etapinter-okt-2026/lwpcz/apply"
+  },
+  {
+    "id": "scada-okt-2026",
+    "title": "Belajar SCADA untuk Otomasi Industri",
+    "short": "SCADA",
+    "field": 1,
+    "topic": 12,
+    "month": "2026-10",
+    "sessions": [
+      {
+        "date": "2026-10-30",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-10-31",
+        "time": "09.00"
+      }
+    ],
+    "description": "Bingung Mau Belajar SCADA tapi mulai dari mana? Mau belajar SCADA tapi di kuliah gak diajarin? Mau Naik Gaji karena bisa SCADA?",
+    "teachers": "Aldo Rahmad Ageng",
+    "material": [],
+    "price": 599000,
+    "benefits": [
+      "Modul Belajar ",
+      "Lifetime Access Materi & Record",
+      "Certificate of Competetence",
+      "Networking with Expert",
+      "Lifetime Consultation",
+      "Maintenance Sheet",
+      "Project Portofolio"
+    ],
+    "link": "https://goakal.com/belajar-elektro/scada-okt-2026/wfm99/apply"
+  },
+  {
+    "id": "switchgearsep2026",
+    "title": "Pelajari Maintenance Switchgear Standar Industri",
+    "short": "Switchgear",
+    "field": 3,
+    "topic": 3,
+    "month": "2026-09",
+    "sessions": [
+      {
+        "date": "2026-09-26",
+        "time": "09.00"
+      },
+      {
+        "date": "2026-09-27",
+        "time": "09.00"
+      }
+    ],
+    "description": "Mau lebih siap Electrical Engineer? Ikuti Maintenance of Electrical Switchgear untuk memahami commissioning, testing, dan maintenance switchgear sesuai standar project.",
+    "teachers": "Nailul Falah",
+    "material": [],
+    "price": 599000,
+    "benefits": [
+      "Modul Belajar ",
+      "Lifetime Access Materi & Record",
+      "Certificate of Competetence",
+      "Networking with Expert",
+      "Lifetime Consultation",
+      "Maintenance Sheet",
+      "Project Portofolio"
+    ],
+    "link": "https://goakal.com/belajar-elektro/switchgearsep2026/z4xa9/apply"
+  },
+  {
+    "id": "mepbuilding26",
+    "title": "Belajar Sistem Kelistrikan Pada Bangunan Dari Ahlinya",
+    "short": "Listrik Gedung",
+    "field": 2,
+    "topic": 4,
+    "month": "2026-09",
+    "sessions": [
+      {
+        "date": "2026-09-12",
+        "time": "13.00"
+      },
+      {
+        "date": "2026-09-13",
+        "time": "13.00"
+      }
+    ],
+    "description": "Masih bingung memahami sistem Electrical pada bangunan secara menyeluruh? Ikuti training ini untuk belajar sistem dari ahlinya!",
+    "teachers": "Edi Patti Sangadji S.T M.T",
+    "material": [],
+    "price": 599000,
+    "benefits": [
+      "Modul Belajar ",
+      "Lifetime Access Materi & Record",
+      "Certificate of Competetence",
+      "Networking with Expert",
+      "Lifetime Consultation",
+      "Excel Calculation",
+      "Project Portofolio"
+    ],
+    "link": "https://goakal.com/belajar-elektro/mepbuilding26/6vy9n/apply"
+  },
+  {
+    "id": "etapbasic-sep-2026",
+    "title": "ETAP Masih Terasa Rumit dan Membingungkan?",
+    "short": "ETAP Dasar",
+    "field": 0,
+    "topic": 15,
+    "month": "2026-09",
+    "sessions": [
+      {
+        "date": "2026-09-02",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-09-03",
+        "time": ""
+      },
+      {
+        "date": "2026-09-04",
+        "time": ""
+      },
+      {
+        "date": "2026-09-07",
+        "time": "19.30"
+      }
+    ],
+    "description": "Baik kamu mahasiswa, fresh graduate, atau sudah kerja tapi belum pernah pegang ETAP, kuasai load flow, short circuit, dan motor starting analysis dari nol sampai bisa bikin model sistem tenaga sendiri",
+    "teachers": "Robby Ilmawan",
+    "material": [],
+    "price": 499000,
+    "benefits": [
+      "Modul Belajar ",
+      "Lifetime Access Materi & Record",
+      "Certificate of Competetence",
+      "Networking with Expert",
+      "Lifetime Consultation",
+      "File Simulasi",
+      "Project Portofolio"
+    ],
+    "link": "https://goakal.com/belajar-elektro/etapbasic-sep-2026/by90r/apply"
+  },
+  {
+    "id": "trafo-agt-2026",
+    "title": "Maintenance Transformator Masih Bikin Kamu Ragu?",
+    "short": "Transformator",
+    "field": 3,
+    "topic": 8,
+    "month": "2026-08",
+    "sessions": [
+      {
+        "date": "2026-08-29",
+        "time": "09.00"
+      },
+      {
+        "date": "2026-08-30",
+        "time": "09.00"
+      }
+    ],
+    "description": "Baik baru mulai karier atau sudah bertahun-tahun, kuasai fundamental, testing, dan maintenance trafo sesuai standar industri dari komponen dasar sampai diagnosa kondisi transformator di lapangan.",
+    "teachers": "Nailul Falah",
+    "material": [],
+    "price": 259000,
+    "benefits": [
+      "Modul Belajar ",
+      "Lifetime Access Materi & Record",
+      "Certificate of Competetence",
+      "Networking with Expert",
+      "Lifetime Consultation",
+      "Maintenance Sheet",
+      "Project Portofolio"
+    ],
+    "link": "https://goakal.com/belajar-elektro/trafo-agt-2026/zztim/apply"
+  },
+  {
+    "id": "dp-juli-2026",
+    "title": "Belajar Desain Panel Electrical",
+    "short": "Desain Panel",
+    "field": 2,
+    "topic": 7,
+    "month": "2026-07",
+    "sessions": [
+      {
+        "date": "2026-07-20",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-07-21",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-07-23",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-07-24",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-07-27",
+        "time": "19.30"
+      }
+    ],
+    "description": "Pelajari cara engineer industri menghitung estimasi, memilih komponen, membuat drawing, hingga approval panel sesuai kebutuhan proyek nyata.",
+    "teachers": "Mochamad Fi’ki Abdillah",
+    "material": [],
+    "price": 599000,
+    "benefits": [
+      "Modul Belajar ",
+      "Lifetime Access Materi & Record",
+      "Certificate of Competetence",
+      "Networking with Expert",
+      "Lifetime Consultation",
+      "Maintenance Sheet",
+      "Project Portofolio"
+    ],
+    "link": "https://goakal.com/belajar-elektro/dp-juli-2026/xdugn/apply"
+  },
+  {
+    "id": "mepbe2026",
+    "title": "MEP Electrical Design Using CAD Software",
+    "short": "MEP CAD",
+    "field": 2,
+    "topic": 13,
+    "month": "2026-07",
+    "sessions": [
+      {
+        "date": "2026-07-18",
+        "time": "13.00"
+      },
+      {
+        "date": "2026-07-19",
+        "time": "13.00"
+      },
+      {
+        "date": "2026-07-25",
+        "time": "13.00"
+      },
+      {
+        "date": "2026-07-26",
+        "time": "13.00"
+      }
+    ],
+    "description": "Siap naik level jadi MEP Electrical Engineer profesional? ⚡ Ikuti MEP Electrical Design Using CAD Software untuk menguasai desain listrik gedung, SLD, layout, dan gambar kerja sesuai standar project.",
+    "teachers": "Ridwan Ramdona",
+    "material": [],
+    "price": 599000,
+    "benefits": [
+      "Modul Belajar ",
+      "Lifetime Access Materi & Record",
+      "Certificate of Competetence",
+      "Networking with Expert",
+      "Lifetime Consultation",
+      "Maintenance Sheet",
+      "Project Portofolio"
+    ],
+    "link": "https://goakal.com/belajar-elektro/mepbe2026/obn2b/apply"
+  },
+  {
+    "id": "plc-series-jul",
+    "title": "Kuasai PLC Study Case Using GX Works2 & TIA Portal",
+    "short": "PLC Series",
+    "field": 1,
+    "topic": 14,
+    "month": "2026-07",
+    "sessions": [
+      {
+        "date": "2026-07-27",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-07-28",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-07-29",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-07-30",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-08-01",
+        "time": "09.00"
+      },
+      {
+        "date": "2026-08-02",
+        "time": "09.00"
+      }
+    ],
+    "description": "Belajar membuat Ladder Logic, simulasi PLC, hingga troubleshooting melalui studi kasus nyata bersama Automation Engineer.",
+    "teachers": "Aldo Rahmad Ageng, Muhammad Waladun S",
+    "material": [],
+    "price": 299000,
+    "benefits": [
+      "Akses Training 1 & 2",
+      "Akses Recording Semua Sesi Training 1 & 2",
+      "Akses Materi Semua Sesi Training 1 & 2",
+      "Sertifikat Training 1 & 2",
+      "File Simulasi Training 1 & 2",
+      "File Software yang akan digunakan pada Training 1 & 2"
+    ],
+    "link": "https://goakal.com/belajar-elektro/plc-series-jul"
+  },
+  {
+    "id": "sldbe2026",
+    "title": "Belajar Single Line Diagram Kelistrikan",
+    "short": "Single Line Diagram",
+    "field": 2,
+    "topic": 11,
+    "month": "2026-07",
+    "sessions": [],
+    "description": "Ingin jadi engineer kelistrikan andal? Pelajari pembuatan dan pembacaan Single Line Diagram (SLD) sebagai dasar penting dalam desain dan analisis sistem kelistrikan industri!",
+    "teachers": "Ir. Riki Khomarudin",
+    "material": [],
+    "price": 599000,
+    "benefits": [
+      "Modul Belajar ",
+      "Lifetime Access Materi & Record",
+      "Certificate of Competetence",
+      "Networking with Expert",
+      "Lifetime Consultation",
+      "Maintenance Sheet",
+      "Project Portofolio"
+    ],
+    "link": "https://goakal.com/belajar-elektro/sldbe2026/6gtrp/apply"
+  },
+  {
+    "id": "trafo2026",
+    "title": "Maintenance Of Power Transformer: Basic, Maintenance and Testing",
+    "short": "Transformator",
+    "field": 3,
+    "topic": 8,
+    "month": "2026-06",
+    "sessions": [
+      {
+        "date": "2026-06-30",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-07-01",
+        "time": "19.30"
+      }
+    ],
+    "description": "Mau lebih siap Electrical Engineer? Ikuti Maintenance of Power Transformator untuk memahami basic, testing, dan maintenance tranformator sesuai standar project.",
+    "teachers": "Nailul Falah",
+    "material": [],
+    "price": 599000,
+    "benefits": [
+      "Modul Belajar ",
+      "Lifetime Access Materi & Record",
+      "Certificate of Competetence",
+      "Networking with Expert",
+      "Lifetime Consultation",
+      "Maintenance Sheet",
+      "Project Portofolio"
+    ],
+    "link": "https://goakal.com/belajar-elektro/trafo2026/tv7pa/apply"
+  },
+  {
+    "id": "pvsys-agt-2026",
+    "title": "Masih Bingung Menghitung Solar Panel yang Tepat?",
+    "short": "PLTS On-Grid",
+    "field": 4,
+    "topic": 1,
+    "month": "2026-09",
+    "sessions": [
+      {
+        "date": "2026-09-05",
+        "time": "09.00"
+      },
+      {
+        "date": "2026-09-06",
+        "time": "09.00"
+      },
+      {
+        "date": "2026-09-10",
+        "time": "19.30"
+      }
+    ],
+    "description": "Ingin menjadi Engineer PLTS atau PV Engineer yang andal? Pelajari perancangan sistem Pembangkit Listrik Tenaga Surya (PLTS) secara komprehensi menggunakan software PVSyst",
+    "teachers": "Assofa Maulana Rahman",
+    "material": [],
+    "price": 599000,
+    "benefits": [
+      "Akses Training",
+      "Akses Recording",
+      "Akses Materi ",
+      "Sertifikat",
+      "File Simulasi ",
+      "File Software "
+    ],
+    "link": "https://goakal.com/belajar-elektro/pvsys-agt-2026/chgq5/apply"
+  },
+  {
+    "id": "scada-be-apr-2026",
+    "title": "Basic SCADA For Automation Engineer using ignition software",
+    "short": "SCADA",
+    "field": 1,
+    "topic": 12,
+    "month": "2026-06",
+    "sessions": [
+      {
+        "date": "2026-06-20",
+        "time": "09.00"
+      },
+      {
+        "date": "2026-06-21",
+        "time": "09.00"
+      }
+    ],
+    "description": "Bingung Mau Belajar SCADA tapi mulai dari mana? Mau belajar SCADA tapi di kuliah gak diajarin? Mau Naik Gaji karena bisa SCADA?",
+    "teachers": "Aldo Rahmad Ageng",
+    "material": [],
+    "price": 599000,
+    "benefits": [
+      "Modul Belajar ",
+      "Lifetime Access Materi & Record",
+      "Certificate of Competetence",
+      "Networking with Expert",
+      "Lifetime Consultation",
+      "Maintenance Sheet",
+      "Project Portofolio"
+    ],
+    "link": "https://goakal.com/belajar-elektro/scada-be-apr-2026/y0asa/apply"
+  },
+  {
+    "id": "psmei2026",
+    "title": "Power System Analysis Using Etap Mei 2026",
+    "short": "Analisis ETAP",
+    "field": 0,
+    "topic": 5,
+    "month": "2026-05",
+    "sessions": [
+      {
+        "date": "2026-05-13",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-05-14",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-05-15",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-05-19",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-05-20",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-05-22",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-05-23",
+        "time": "09.00"
+      }
+    ],
+    "description": "Ingin jadi engineer sistem tenaga listrik? Pelajari analisis dasar hingga menengah menggunakan ETAP, mulai dari load flow, short circuit, hingga koordinasi proteksi sebagai bekal profesionalmu",
+    "teachers": "Robby Ilmawan, Sultanto Hermawan Putra",
+    "material": [],
+    "price": 299000,
+    "benefits": [
+      "Akses Training 1 & 2",
+      "Akses Recording Semua Sesi Training 1 & 2",
+      "Akses Materi Semua Sesi Training 1 & 2",
+      "Sertifikat Training 1 & 2",
+      "File Simulasi Training 1 & 2",
+      "File Software yang akan digunakan pada Training 1 & 2"
+    ],
+    "link": "https://goakal.com/belajar-elektro/psmei2026"
+  },
+  {
+    "id": "plts-series-mei-2026",
+    "title": "PLTS Series - Basic On-Grid Solar & Designing Solar Power System",
+    "short": "PLTS Series",
+    "field": 4,
+    "topic": 16,
+    "month": "2026-05",
+    "sessions": [
+      {
+        "date": "2026-05-16",
+        "time": "09.00"
+      },
+      {
+        "date": "2026-05-17",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-05-19",
+        "time": "20.00"
+      },
+      {
+        "date": "2026-05-20",
+        "time": "20.00"
+      },
+      {
+        "date": "2026-05-21",
+        "time": "20.00"
+      }
+    ],
+    "description": "Training ini cocok untuk kamu yang ingin memahami implementasi energi surya secara real-case, mulai dari konsep hingga studi kasus menggunakan software PVSyst.",
+    "teachers": "Rizki Khairi, Farhan Hafizh",
+    "material": [],
+    "price": 299000,
+    "benefits": [
+      "Akses Training 1 & 2",
+      "Akses Recording Semua Sesi Training 1 & 2",
+      "Akses Materi Semua Sesi Training 1 & 2",
+      "Sertifikat Training 1 & 2",
+      "Project Portfolio",
+      "Excel Calculation"
+    ],
+    "link": "https://goakal.com/belajar-elektro/plts-series-mei-2026"
+  },
+  {
+    "id": "switchgear-mei-2026",
+    "title": "MV & LV Switchgear in EPCC Project: System, Components and Sizing",
+    "short": "Switchgear MV/LV",
+    "field": 2,
+    "topic": 17,
+    "month": "2026-05",
+    "sessions": [
+      {
+        "date": "2026-05-09",
+        "time": "09.00"
+      },
+      {
+        "date": "2026-05-10",
+        "time": "09.00"
+      },
+      {
+        "date": "2026-05-16",
+        "time": "09.00"
+      }
+    ],
+    "description": "Mau lebih siap Electrical Engineer? Ikuti Maintenance of Electrical Switchgear untuk memahami commissioning, testing, dan maintenance switchgear sesuai standar project.",
+    "teachers": "Hasbi Fadli",
+    "material": [],
+    "price": 599000,
+    "benefits": [
+      "Modul Belajar ",
+      "Lifetime Access Materi & Record",
+      "Certificate of Competetence",
+      "Networking with Expert",
+      "Lifetime Consultation",
+      "Maintenance Sheet",
+      "Project Portofolio"
+    ],
+    "link": "https://goakal.com/belajar-elektro/switchgear-mei-2026/ztkxm/apply"
+  },
+  {
+    "id": "COMTEST-BE-APR-2026",
+    "title": "Maintenance of Electrical Switchgear: Commisioning, Testing and Maintenance",
+    "short": "Switchgear",
+    "field": 3,
+    "topic": 3,
+    "month": "2026-05",
+    "sessions": [
+      {
+        "date": "2026-05-05",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-05-06",
+        "time": "19.30"
+      }
+    ],
+    "description": "Mau lebih siap Electrical Engineer? Ikuti Maintenance of Electrical Switchgear untuk memahami commissioning, testing, dan maintenance switchgear sesuai standar project.",
+    "teachers": "Nailul Falah",
+    "material": [],
+    "price": 189000,
+    "benefits": [
+      "Modul Belajar ",
+      "Lifetime Access Materi & Record",
+      "Certificate of Competetence",
+      "Networking with Expert",
+      "Lifetime Consultation",
+      "Maintenance Sheet",
+      "Project Portofolio"
+    ],
+    "link": "https://goakal.com/belajar-elektro/COMTEST-BE-APR-2026/4m44r/apply"
+  },
+  {
+    "id": "plc-series-apr-2026",
+    "title": "PLC Series - GX Works And Tia Portal",
+    "short": "PLC Series",
+    "field": 1,
+    "topic": 14,
+    "month": "2026-04",
+    "sessions": [
+      {
+        "date": "2026-04-01",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-04-02",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-04-03",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-04-06",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-04-07",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-04-09",
+        "time": "19.30"
+      }
+    ],
+    "description": "Pada training ini kamu akan belajar PLC menggunakan software GX WORKS dan TIA PORTAL, kamu juga akan belajar dari automation engineer yang berpengalaman cocok untuk upgrade skill PLC kamu.",
+    "teachers": "Aldo Rahmad Ageng, Muhammad Waladun S",
+    "material": [],
+    "price": 129000,
+    "benefits": [
+      "Akses Training 1 & 2",
+      "Akses Recording Semua Sesi Training 1 & 2",
+      "Akses Materi Semua Sesi Training 1 & 2",
+      "Sertifikat Training 1 & 2",
+      "File Simulasi Training 1 & 2",
+      "File Software yang akan digunakan pada Training 1 & 2"
+    ],
+    "link": "https://goakal.com/belajar-elektro/plc-series-apr-2026"
+  },
+  {
+    "id": "be-ps-apr-2026",
+    "title": "Power System Protection: Fundamentals, Simulation & Protection Device Sizing",
+    "short": "Proteksi Listrik",
+    "field": 0,
+    "topic": 9,
+    "month": "2026-05",
+    "sessions": [
+      {
+        "date": "2026-05-27",
+        "time": "09.00"
+      },
+      {
+        "date": "2026-05-28",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-05-29",
+        "time": "19.30"
+      }
+    ],
+    "description": "Pelajari Power System Protection secara praktis ⚡ Mulai dari dasar proteksi, simulasi gangguan, hingga perhitungan dan sizing perangkat proteksi sesuai standar.",
+    "teachers": "Ir. Riki Khomarudin",
+    "material": [],
+    "price": 259000,
+    "benefits": [
+      "Modul Belajar ",
+      "Lifetime Access Materi & Record",
+      "Certificate of Competetence",
+      "Networking with Expert",
+      "Lifetime Consultation",
+      "Maintenance Sheet",
+      "Project Portofolio"
+    ],
+    "link": "https://goakal.com/belajar-elektro/be-ps-apr-2026/ze5dx/apply"
+  },
+  {
+    "id": "dp-april-2026",
+    "title": "Industrial Electrical Distribution Panel: Estimation, Design & Drawing",
+    "short": "Desain Panel",
+    "field": 2,
+    "topic": 7,
+    "month": "2026-04",
+    "sessions": [
+      {
+        "date": "2026-04-13",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-04-14",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-04-15",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-04-17",
+        "time": "19.30"
+      },
+      {
+        "date": "2026-04-20",
+        "time": "19.30"
+      }
+    ],
+    "description": "Skill penting bagi electrical engineer adalah kemampuan estimasi, design, dan drawing panel sesuai standar project. Skill ini sangat dibutuhkan baik sebagai kontraktor maupun owner.",
+    "teachers": "Mochamad Fi’ki Abdillah",
+    "material": [],
+    "price": 219000,
+    "benefits": [
+      "Modul Belajar ",
+      "Lifetime Access Materi & Record",
+      "Certificate of Competetence",
+      "Networking with Expert",
+      "Lifetime Consultation",
+      "Maintenance Sheet",
+      "Project Portofolio"
+    ],
+    "link": "https://goakal.com/belajar-elektro/dp-april-2026/dqizw/apply"
+  },
+  {
+    "id": "mepcad-April2026",
+    "title": "MEP Electrical Design Using CAD Software",
+    "short": "MEP CAD",
+    "field": 2,
+    "topic": 13,
+    "month": "2026-04",
+    "sessions": [
+      {
+        "date": "2026-04-11",
+        "time": "13.00"
+      },
+      {
+        "date": "2026-04-12",
+        "time": "13.00"
+      },
+      {
+        "date": "2026-04-18",
+        "time": "13.00"
+      },
+      {
+        "date": "2026-04-19",
+        "time": "13.00"
+      }
+    ],
+    "description": "Siap naik level jadi MEP Electrical Engineer profesional? ⚡ Ikuti MEP Electrical Design Using CAD Software untuk menguasai desain listrik gedung, SLD, layout, dan gambar kerja sesuai standar project.",
+    "teachers": "Ridwan Ramdona",
+    "material": [],
+    "price": 169000,
+    "benefits": [
+      "Modul Belajar ",
+      "Lifetime Access Materi & Record",
+      "Certificate of Competetence",
+      "Networking with Expert",
+      "Lifetime Consultation",
+      "Maintenance Sheet",
+      "Project Portofolio"
+    ],
+    "link": "https://goakal.com/belajar-elektro/mepcad-April2026/0cais/apply"
+  },
+  {
+    "id": "MI-BE-MAR-2026",
+    "title": "Maintenance of Motor Induction: Commisioning, Testing and Maintenance",
+    "short": "Motor Induksi",
+    "field": 3,
+    "topic": 18,
+    "month": "2026-03",
+    "sessions": [
+      {
+        "date": "2026-03-04",
+        "time": "20.00"
+      },
+      {
+        "date": "2026-03-05",
+        "time": "20.00"
+      }
+    ],
+    "description": "Mau lebih siap jadi Electrical Engineer? Ikuti Maintenance of Induction Motor untuk memahami commissioning, testing, dan maintenance motor induksi sesuai standar project.",
+    "teachers": "Nailul Falah",
+    "material": [],
+    "price": 119000,
+    "benefits": [
+      "Modul Belajar ",
+      "Lifetime Access Materi & Record",
+      "Certificate of Competetence",
+      "Networking with Expert",
+      "Lifetime Consultation",
+      "Maintenance Sheet",
+      "Project Portofolio"
+    ],
+    "link": "https://goakal.com/belajar-elektro/MI-BE-MAR-2026/ar6nd/apply"
+  },
+  {
+    "id": "DIGSILENT",
+    "title": "Basic Power System Analysis Using DigSilent Power Factory",
+    "short": "DIgSILENT",
+    "field": 0,
+    "topic": 19,
+    "month": "2026-02",
+    "sessions": [
+      {
+        "date": "2026-02-12",
+        "time": ""
+      },
+      {
+        "date": "2026-02-14",
+        "time": ""
+      },
+      {
+        "date": "2026-02-15",
+        "time": "19.30"
+      }
+    ],
+    "description": "Skill penting bagi Power System Engineer adalah mampu analisis & simulasi sistem tenaga pakai DIgSILENT PowerFactory. Mulai dari load flow, short circuit, hingga studi proteksi untuk hasil akurat. ⚡",
+    "teachers": "Alfi Nugraha",
+    "material": [],
+    "price": 149000,
+    "benefits": [
+      "Modul Belajar ",
+      "Lifetime Access Materi & Record",
+      "Certificate of Competetence",
+      "Networking with Expert",
+      "Lifetime Consultation",
+      "Maintenance Sheet",
+      "Project Portofolio"
+    ],
+    "link": "https://goakal.com/belajar-elektro/DIGSILENT/nwbuw/apply"
+  },
+  {
+    "id": "HELIOSCOPE-BE-FEB-2026",
+    "title": "Designing Solar Power System Using Helioscope Software",
+    "short": "Helioscope",
+    "field": 4,
+    "topic": 20,
+    "month": "2026-02",
+    "sessions": [
+      {
+        "date": "2026-02-10",
+        "time": ""
+      },
+      {
+        "date": "2026-02-11",
+        "time": ""
+      },
+      {
+        "date": "2026-02-12",
+        "time": "19.30"
+      }
+    ],
+    "description": "Skill penting bagi PV Engineer adalah mampu desain & simulasi PLTS pakai Helioscope. Mulai dari layout, shading, hingga estimasi energi untuk hasil yang akurat dan siap project. ☀️",
+    "teachers": "Farhan Hafiz",
+    "material": [],
+    "price": 129000,
+    "benefits": [
+      "Modul Belajar ",
+      "Lifetime Access Materi & Record",
+      "Certificate of Competetence",
+      "Networking with Expert",
+      "Lifetime Consultation",
+      "Maintenance Sheet",
+      "Project Portofolio"
+    ],
+    "link": "https://goakal.com/belajar-elektro/HELIOSCOPE-BE-FEB-2026/lody2/apply"
+  }
+]

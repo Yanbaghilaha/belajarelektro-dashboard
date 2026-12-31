@@ -1,0 +1,1010 @@
+{
+  "total": 793,
+  "info": {
+    "plts-januari-2027": {
+      "count": 8,
+      "trainers": [
+        {
+          "name": "Farhan Hafizh",
+          "role": "Senior Design Engineer",
+          "image": "/trainers/hrlpAufVOCEc7uPJ3h3Pj.jpg"
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Arfan Fahmi",
+          "role": "",
+          "quote": "Sangat bermanfaat dan mudah dipahami"
+        },
+        {
+          "name": "Rafly Ramadhan",
+          "role": "",
+          "quote": "saya merasa sangat puas dan terkesan dengan pelatihan yang diselenggarakan oleh belajar elektro. memberikan fondasi pengetahuan dan keterampilan. penjelasan yang sangat mudah dipahami terlebih lagi bagi saya yang masih awam atau dari 0 di elektro ."
+        },
+        {
+          "name": "Iman Solehudin, S.T.",
+          "role": "",
+          "quote": "saya mengikuti pelatihan ini dengan menonton ulang, karena ada pekerjaan yang mengakibatkan saya tidak bisa mengikuti live. namun materi yang disampaikan banyak memberi pengetahuan tentang PLTS khususnya simulasi menggunakan aplikasi PVSyst. Semoga ini menjadi bekal untuk saya bisa diterima di pekerjaan khususnya bidang PLTS."
+        },
+        {
+          "name": "Rainda Ramadan",
+          "role": "",
+          "quote": "Materi yang sangat menarik dan menambah wawasan tentang pemodelan PLTS menggunakan software PVsyst"
+        },
+        {
+          "name": "Muhammad Kavindra Najib",
+          "role": "",
+          "quote": "Training sangat bermanfaat, materi disampaikan dengan jelas, mudah dipahami, dan disertai contoh praktik di PVsyst sehingga membantu saya memahami proses perancangan PLTS dengan lebih baik."
+        },
+        {
+          "name": "Raditya Perdana",
+          "role": "",
+          "quote": "Sangat senang, ilmu dapat diserap dengan baik, admin Fast respon dan ramah, materi dapat diakses walau sudah lama"
+        }
+      ],
+      "features": [
+        {
+          "title": "Zoom + rekaman",
+          "body": "Hadir langsung atau tonton ulang, dua-duanya dapat"
+        },
+        {
+          "title": "Certificate of Completion",
+          "body": "Untuk CV dan LinkedIn"
+        },
+        {
+          "title": "Lifetime access",
+          "body": "Materi, rekaman, dan file pendukung bisa diakses kapan saja"
+        }
+      ]
+    },
+    "plc-jan-2027": {
+      "count": 0,
+      "trainers": [
+        {
+          "name": "Aldo Rahmad Ageng",
+          "role": "Control System Engineer",
+          "image": "/trainers/BapT1YCPymtFQFxLAhybe.jpg"
+        }
+      ],
+      "reviews": [
+        {
+          "name": "R. P.",
+          "role": "Peserta batch Juli 2026",
+          "quote": "Pembelajaranya langsung menggunakan software, beda dengan yang lain"
+        },
+        {
+          "name": "D. A.",
+          "role": "Peserta batch Juli 2026",
+          "quote": "Karena materinya mudah dipahami, praktis, dan sesuai dengan kebutuhan industri"
+        },
+        {
+          "name": "I. N. C.",
+          "role": "Peserta batch Juli 2026",
+          "quote": "Karena materi yang ditawarkan lengkap dan dilakukan dalam 3 hari"
+        }
+      ],
+      "features": [
+        {
+          "title": "Satu software: GX Works2",
+          "body": "Belajar menyusun program PLC Mitsubishi bersama Aldo Rahmad Ageng, Control System Engineer."
+        },
+        {
+          "title": "Latihan dengan simulator",
+          "body": "Ubah kondisi tombol atau sensor dalam simulasi, lalu amati apakah program merespons sesuai rencana."
+        },
+        {
+          "title": "Bisa diulang kapan saja",
+          "body": "Akses materi, rekaman ketiga sesi, dan file simulasi selamanya untuk latihan mandiri."
+        }
+      ]
+    },
+    "instrumentation-januari-2027": {
+      "count": 1,
+      "trainers": [
+        {
+          "name": "Evan Prapanca",
+          "role": "Sr. Engineer Instrument and Control",
+          "image": "/trainers/Uc3XQLSdWroFMwxYJQoaV.jpg"
+        }
+      ],
+      "reviews": [
+        {
+          "name": "M. A. R.",
+          "role": "Alumni Oil & Gas · Penilaian 10/10 di 4 aspek",
+          "quote": "sangat edukatif serta menambah pengetahuan dasar dan lanjutan"
+        },
+        {
+          "name": "J. A.",
+          "role": "Alumni Oil & Gas · Penilaian 10/10 di 4 aspek",
+          "quote": "Pembahasan yg jarang ada tentang instrumets di oil and gas"
+        }
+      ],
+      "features": [
+        {
+          "title": "Instrumentasi manufaktur",
+          "body": "Pelajari cara kerja sensor proximity dan fotoelektrik serta input digital sinking dan sourcing."
+        },
+        {
+          "title": "Contoh diagram dan datasheet",
+          "body": "Pelajari hubungan sensor dengan sistem kontrol lewat wiring diagram dan loop diagram."
+        },
+        {
+          "title": "Akses selamanya",
+          "body": "Tonton ulang rekaman ketiga sesi dan akses materi serta file pendukung kapan saja."
+        }
+      ]
+    },
+    "switchgeardes2026": {
+      "count": 15,
+      "trainers": [
+        {
+          "name": "Nailul Falah",
+          "role": "Electrical Engineer 9+ Years Experience",
+          "image": "/trainers/-EMqlha_zfLFElFOJHouK.jpg"
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Rendi Yudha Frendika",
+          "role": "Mahasiswa",
+          "quote": "Kesan saya sangat menarik sekali mengikuti webinar dari belajar elektro ini, dengan pemateri yang dapat menyampaikan materi secara konsep matematis dan teori ini sangat mudah dipahami.pesan saya semoga belajar elektro terus berkembang hingga menjadi platform yang sangat mengedukasi bagi kalangan elektro"
+        },
+        {
+          "name": "Riswandi Rukman",
+          "role": "Mahasiswa",
+          "quote": "Training ini sangat bermanfaat bagi saya, apalagi dengan mentor yang sangat luar biasa bisa menjelaskan dengan cara yang mudah dipahami"
+        },
+        {
+          "name": "Febriansyah",
+          "role": "Operator Turbin Uap",
+          "quote": "Sangat senang bisa menjadi bagian dari Belajar Elektro. Saya harap bisa terus belajar di platform Belajar Elektro untuk peningkatan karir."
+        },
+        {
+          "name": "Pequinta Alnajua Wisyah",
+          "role": "Junior Engineer",
+          "quote": "Penjelasan dari pemateri bagi saya yang pemula sudah cukup detail disertai dengan contoh pekerjaan ril dilapangan."
+        },
+        {
+          "name": "Imam Alwafi",
+          "role": "Mahasiswa",
+          "quote": "Terima kasih kepada belajar elektro karena telah mengadakan Training ini. Saya sangat senang karena ilmu tentang topik hari ini akan sangat bermanfaat buat saya."
+        }
+      ],
+      "features": []
+    },
+    "etap-desember-2026": {
+      "count": 16,
+      "trainers": [
+        {
+          "name": "Robby Hirmawan",
+          "role": "6 years Experience as Engineer Power Plant Combine Cycle Gas Turbine",
+          "image": "/trainers/8dfZpte4g4ArNGQaTer6g.jpg"
+        }
+      ],
+      "reviews": [],
+      "features": [
+        {
+          "title": "Zoom + rekaman",
+          "body": "Hadir langsung atau tonton ulang, dua-duanya dapat"
+        },
+        {
+          "title": "File simulasi ETAP",
+          "body": "Model dan studi kasus bisa dibuka ulang kapan saja"
+        },
+        {
+          "title": "Certificate of Completion",
+          "body": "Untuk CV dan LinkedIn"
+        }
+      ]
+    },
+    "mep-desember-2026": {
+      "count": 20,
+      "trainers": [
+        {
+          "name": "Edi Patti Sangadji",
+          "role": "Corporate Specialist FMS",
+          "image": "/trainers/z-TOr9T8Oau1byiX9l1jy.jpg"
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Leander Kristof Setiawan",
+          "role": "",
+          "quote": "Materi dikemas dengan baik untuk pemula dan yang membuat terbantu adalah sesi tanya jawab antar ahli dan orang lapangan yang sharing mengenai berbagai macam case sehingga mendapat wawasan baru dan dapat memitigasi kasus serupa."
+        },
+        {
+          "name": "Maulana Abdul Fathir",
+          "role": "",
+          "quote": "Terbantu dengan pekerjaan saya di bidang pembangkit listrik PLTGU dan mempermudah maintenance saat kita tau ilmunya."
+        },
+        {
+          "name": "Brooklyn Jonathan Walean",
+          "role": "",
+          "quote": "Pengalaman sangat baik. Saya sangat terbantu dalam memahami fundamental elektrikal untuk sistem MEP."
+        }
+      ],
+      "features": [
+        {
+          "title": "Zoom + rekaman",
+          "body": "Hadir langsung atau tonton ulang, dua-duanya dapat"
+        },
+        {
+          "title": "Certificate of Completion",
+          "body": "Untuk CV dan LinkedIn"
+        },
+        {
+          "title": "Lifetime access",
+          "body": "Materi, rekaman, dan konsultasi tidak kedaluwarsa"
+        }
+      ]
+    },
+    "maintenance-nov-2026": {
+      "count": 19,
+      "trainers": [
+        {
+          "name": "Nailul Falah",
+          "role": "Electrical Engineer 9+ Years Experience",
+          "image": "/trainers/-EMqlha_zfLFElFOJHouK.jpg"
+        }
+      ],
+      "reviews": [],
+      "features": []
+    },
+    "lightingdesign-desember-2026": {
+      "count": 25,
+      "trainers": [
+        {
+          "name": "Muhammad Ihsan",
+          "role": "Electrical Engineer at Mining Company",
+          "image": "/trainers/3ecs6uRfHzyfnUmKL7iNS.jpg"
+        }
+      ],
+      "reviews": [],
+      "features": []
+    },
+    "panel-desember-2026": {
+      "count": 34,
+      "trainers": [
+        {
+          "name": "Mochamad Fi’ki Abdillah",
+          "role": "7+ Years Experience Electrical Panel Maker",
+          "image": "/trainers/6ZNrLEM8LkV_HdfqR0hJZ.jpg"
+        }
+      ],
+      "reviews": [],
+      "features": []
+    },
+    "plcstudycaseusinggxworks-november-2026": {
+      "count": 0,
+      "trainers": [
+        {
+          "name": "Aldo Rahmad Ageng",
+          "role": "Experience as Control System Engineer at Industrial IT Consultant",
+          "image": "/trainers/DlT9LqfDeOdV0iZBSvXnp.jpg"
+        }
+      ],
+      "reviews": [],
+      "features": []
+    },
+    "powersystem-nov-2026": {
+      "count": 49,
+      "trainers": [
+        {
+          "name": "Ir. Riki Khomarudin",
+          "role": "8 + Years Experience As Electrical Engineer",
+          "image": "/trainers/Kw0ta3V_66lfIAXzvBhR5.jpg"
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Indah Mustika Hazaar",
+          "role": "Mahasiswa",
+          "quote": "Sangat menyenangkan bisa mengetahui dasar dasar dari sistem PLTS diperkenalkan juga dengan aplikasi yang bisa membantu kita merancang sebelum terjun langsung dan sangat menginspirasi"
+        },
+        {
+          "name": "Fuadil Islami",
+          "role": "Mahasiswa",
+          "quote": "Menarik, banyak belajar tentang perencanaan PLTS. bukan hanya menggunakan PVSyst tp juga analisa kelayakan teknis dan ekonomi yang memang penting apalagi untuk dilihat vendor ataupun umum"
+        },
+        {
+          "name": "Rendi Yudha Frendika",
+          "role": "Mahasiswa",
+          "quote": "Kesan saya sangat menarik sekali mengikuti webinar dari belajar elektro ini, dengan pemateri yang dapat menyampaikan materi secara konsep matematis dan teori ini sangat mudah dipahami.pesan saya semoga belajar elektro terus berkembang hingga menjadi platform yang sangat mengedukasi bagi kalangan elektro"
+        },
+        {
+          "name": "Nilam Putri Ananda Sanusi",
+          "role": "Mahasiswa",
+          "quote": "Materi yang disampaikan sangat membantu untuk pengenalan komponen solar pv dan simulasi pvsyst, narasumber juga menyampaikan dengan jelas dan rinci."
+        },
+        {
+          "name": "Riswandi Rukman",
+          "role": "Mahasiswa",
+          "quote": "Webinar ini sangat bermanfaat bagi saya, apalagi dengan mentor yang sangat luar biasa bisa menjelaskan dengan cara yang mudah dipahami"
+        }
+      ],
+      "features": []
+    },
+    "plc-okt2026": {
+      "count": 27,
+      "trainers": [
+        {
+          "name": "Muhammad Waladun S",
+          "role": "Automation Specialist",
+          "image": "/trainers/4b8fVmDqRKv5ac8vbxqWK.jpg"
+        }
+      ],
+      "reviews": [],
+      "features": []
+    },
+    "sld-okt2026": {
+      "count": 47,
+      "trainers": [
+        {
+          "name": "Ir. Riki Khomarudin",
+          "role": "Experiences As Electrical Engineer",
+          "image": "/trainers/QuhazPyv9fR7NVkbR0M7M.jpg"
+        }
+      ],
+      "reviews": [],
+      "features": []
+    },
+    "panelokt2026": {
+      "count": 44,
+      "trainers": [
+        {
+          "name": "Mochamad Fi’ki Abdillah",
+          "role": "7+ Years Experience Electrical Panel Maker",
+          "image": "/trainers/6ZNrLEM8LkV_HdfqR0hJZ.jpg"
+        }
+      ],
+      "reviews": [],
+      "features": []
+    },
+    "etapinter-okt-2026": {
+      "count": 32,
+      "trainers": [
+        {
+          "name": "Assofa Maulana R",
+          "role": "Electrical Engineer at Oil and Gas Company",
+          "image": "/trainers/q85E-dyNg6I-VGuS-kwLX.jpg"
+        }
+      ],
+      "reviews": [],
+      "features": []
+    },
+    "scada-okt-2026": {
+      "count": 18,
+      "trainers": [
+        {
+          "name": "Aldo Rahmad Ageng",
+          "role": "Control System Engineer",
+          "image": "/trainers/bZ5s2cOP8RqElq9C-iG0c.jpg"
+        }
+      ],
+      "reviews": [],
+      "features": []
+    },
+    "mepbuilding26": {
+      "count": 54,
+      "trainers": [
+        {
+          "name": "Edi Patti Sangadji S.T M.T",
+          "role": "Head Division GA & FMS",
+          "image": "/trainers/VPBiUeHecL0R4Gw_yfgQN.jpg"
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Okta Wirawan",
+          "role": "Peserta Training",
+          "quote": "Sangat bermanfaat. Materi yang disampaikan sangat aplikatif dan menjembatani teori kelistrikan dengan praktik penggambaran di software. Saya jadi mengerti bahwa menggambar di AutoCAD tidak hanya soal garis, tapi juga harus valid secara hitungan teknis"
+        },
+        {
+          "name": "IMAN SOLEHUDIN",
+          "role": "Peserta Training",
+          "quote": "Saya merasa bahwa dengan mengikuti training langsung mendapat pengalaman yang lebih aplikatif yang insya allah dapat membantu untuk melamar kerja melalui portofolio."
+        },
+        {
+          "name": "Aditya Ervansyah",
+          "role": "Peserta Training",
+          "quote": "Kesan yang saya rasa, terkait materi yang diberikan awalnya saya rasa cukup kompleks, namun penjabaran teknis dan detail memberikan saya kemudahan untuk memahamu flow seorang designer MEP itu seperti apa, dan saya menyadari bahwa hal kompleks ternyata dimulai dari detail kecil"
+        },
+        {
+          "name": "Rayhan Irfan Fajri",
+          "role": "Peserta Training",
+          "quote": "Kesan saya selama mengikuti training dari Belajar Elektro sangat positif. Materi yang disampaikan relevan dengan kebutuhan dunia kerja, khususnya di bidang kelistrikan dan sistem tenaga, serta disusun secara runtut dari konsep dasar hingga penerapan praktis. Penyampaian materi cukup jelas dan aplikatif, sehingga membantu saya memahami keterkaitan antara teori dan kondisi lapangan. Selain itu, contoh kasus dan pembahasan teknis yang diberikan membuat proses belajar menjadi lebih efektif dan menambah wawasan dalam menganalisis permasalahan kelistrikan secara sistematis."
+        },
+        {
+          "name": "Muhammad Shidiq Fadillah",
+          "role": "Peserta Training",
+          "quote": "seru,menarik,dan pastinya kelasnya berdaging"
+        }
+      ],
+      "features": []
+    },
+    "switchgearsep2026": {
+      "count": 32,
+      "trainers": [
+        {
+          "name": "Nailul Falah",
+          "role": "Electrical Engineer 9+ Years Experience",
+          "image": "/trainers/-EMqlha_zfLFElFOJHouK.jpg"
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Rendi Yudha Frendika",
+          "role": "Mahasiswa",
+          "quote": "Kesan saya sangat menarik sekali mengikuti webinar dari belajar elektro ini, dengan pemateri yang dapat menyampaikan materi secara konsep matematis dan teori ini sangat mudah dipahami.pesan saya semoga belajar elektro terus berkembang hingga menjadi platform yang sangat mengedukasi bagi kalangan elektro"
+        },
+        {
+          "name": "Riswandi Rukman",
+          "role": "Mahasiswa",
+          "quote": "Training ini sangat bermanfaat bagi saya, apalagi dengan mentor yang sangat luar biasa bisa menjelaskan dengan cara yang mudah dipahami"
+        },
+        {
+          "name": "Febriansyah",
+          "role": "Operator Turbin Uap",
+          "quote": "Sangat senang bisa menjadi bagian dari Belajar Elektro. Saya harap bisa terus belajar di platform Belajar Elektro untuk peningkatan karir."
+        },
+        {
+          "name": "Pequinta Alnajua Wisyah",
+          "role": "Junior Engineer",
+          "quote": "Penjelasan dari pemateri bagi saya yang pemula sudah cukup detail disertai dengan contoh pekerjaan ril dilapangan."
+        },
+        {
+          "name": "Imam Alwafi",
+          "role": "Mahasiswa",
+          "quote": "Terima kasih kepada belajar elektro karena telah mengadakan Training ini. Saya sangat senang karena ilmu tentang topik hari ini akan sangat bermanfaat buat saya."
+        }
+      ],
+      "features": []
+    },
+    "dp-juli-2026": {
+      "count": 46,
+      "trainers": [
+        {
+          "name": "Mochamad Fi’ki Abdillah",
+          "role": "7+ Years Experience Electrical Panel Maker",
+          "image": "/trainers/6ZNrLEM8LkV_HdfqR0hJZ.jpg"
+        }
+      ],
+      "reviews": [],
+      "features": []
+    },
+    "etapbasic-sep-2026": {
+      "count": 35,
+      "trainers": [
+        {
+          "name": "Robby Ilmawan",
+          "role": "6 years Experience as Engineer Power Plant Combine Cycle Gas Turbine",
+          "image": "/trainers/unWLaxh7LMU6z4HKsGmd_.jpg"
+        }
+      ],
+      "reviews": [],
+      "features": []
+    },
+    "trafo-agt-2026": {
+      "count": 18,
+      "trainers": [
+        {
+          "name": "Nailul Falah",
+          "role": "9 + Years Experience Electrical Panel Maker",
+          "image": "/trainers/-EMqlha_zfLFElFOJHouK.jpg"
+        }
+      ],
+      "reviews": [],
+      "features": []
+    },
+    "plc-series-jul": {
+      "count": 42,
+      "trainers": [
+        {
+          "name": "Aldo Rahmad Ageng",
+          "role": "Control System Engineer",
+          "image": "/trainers/BapT1YCPymtFQFxLAhybe.jpg"
+        },
+        {
+          "name": "Muhammad Waladun S",
+          "role": "Automation Specialist",
+          "image": "/trainers/TD65koA_ucuZIEAYTONWx.jpg"
+        }
+      ],
+      "reviews": [],
+      "features": []
+    },
+    "mepbe2026": {
+      "count": 1,
+      "trainers": [
+        {
+          "name": "Ridwan Ramdona",
+          "role": "Electrical Drafter",
+          "image": "/trainers/V_tAqAXXwxSevtzGB_rMr.jpg"
+        }
+      ],
+      "reviews": [],
+      "features": []
+    },
+    "sldbe2026": {
+      "count": 39,
+      "trainers": [
+        {
+          "name": "Ir. Riki Khomarudin",
+          "role": "Senior Electrical Engineer",
+          "image": "/trainers/0TTM0Br6-vHtglaHXx06s.jpg"
+        }
+      ],
+      "reviews": [],
+      "features": []
+    },
+    "pvsys-agt-2026": {
+      "count": 23,
+      "trainers": [
+        {
+          "name": "Assofa Maulana Rahman",
+          "role": "Electrical Engineer at Oil and Gas Company",
+          "image": "/trainers/340SwbYhqnfYQgds6o_Pk.jpg"
+        }
+      ],
+      "reviews": [],
+      "features": []
+    },
+    "trafo2026": {
+      "count": 17,
+      "trainers": [
+        {
+          "name": "Nailul Falah",
+          "role": "Electrical Engineer 9+ Years Experience",
+          "image": "/trainers/-EMqlha_zfLFElFOJHouK.jpg"
+        }
+      ],
+      "reviews": [],
+      "features": []
+    },
+    "scada-be-apr-2026": {
+      "count": 33,
+      "trainers": [
+        {
+          "name": "Aldo Rahmad Ageng",
+          "role": "Control System Engineer",
+          "image": "/trainers/bZ5s2cOP8RqElq9C-iG0c.jpg"
+        }
+      ],
+      "reviews": [],
+      "features": []
+    },
+    "plts-series-mei-2026": {
+      "count": 9,
+      "trainers": [
+        {
+          "name": "Rizki Khairi",
+          "role": "4+ Years Experiences as Engineer at Renewable Energy Industry",
+          "image": "/trainers/pNfo0p_z1Uyj0wbHu_u7m.jpg"
+        },
+        {
+          "name": "Farhan Hafizh",
+          "role": "Senior Design Engineer",
+          "image": "/trainers/hrlpAufVOCEc7uPJ3h3Pj.jpg"
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Rendi Yudha Frendika",
+          "role": "Mahasiswa",
+          "quote": "Kesan saya sangat menarik sekali mengikuti webinar dari belajar elektro ini, dengan pemateri yang dapat menyampaikan materi secara konsep matematis dan teori ini sangat mudah dipahami. pesan saya semoga belajar elektro terus berkembang hingga menjadi platform yang sangat mengedukasi bagi kalangan elektro"
+        },
+        {
+          "name": "Riswandi Rukman",
+          "role": "Mahasiswa",
+          "quote": "Training ini sangat bermanfaat bagi saya, apalagi dengan mentor yang sangat luar biasa bisa menjelaskan dengan cara yang mudah dipahami"
+        },
+        {
+          "name": "Febriansyah",
+          "role": "Operator Turbin Uap",
+          "quote": "Sangat senang bisa menjadi bagian dari Belajar Elektro. Saya harap bisa terus belajar di platform Belajar Elektro untuk peningkatan karir"
+        },
+        {
+          "name": "Pequinta Alnajua Wisyah",
+          "role": "Junior Engineer",
+          "quote": "Penjelasan dari pemateri bagi saya yang pemula sudah cukup detail disertai dengan contoh pekerjaan ril dilapangan"
+        },
+        {
+          "name": "Imam Alwafi",
+          "role": "Mahasiswa",
+          "quote": "Terima kasih kepada belajar elektro karena telah mengadakan training ini. Saya sangat senang karena ilmu tentang topik hari ini akan sangat bermanfaat buat saya"
+        }
+      ],
+      "features": []
+    },
+    "switchgear-mei-2026": {
+      "count": 25,
+      "trainers": [
+        {
+          "name": "Hasbi Fadli",
+          "role": "14 + Years Experience as Electrical Engineer in Industrial and Oil and Gas EPCC",
+          "image": "/trainers/1eHEEcWobsL-3f49jVk89.jpg"
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Rendi Yudha Frendika",
+          "role": "Mahasiswa",
+          "quote": "Kesan saya sangat menarik sekali mengikuti webinar dari belajar elektro ini, dengan pemateri yang dapat menyampaikan materi secara konsep matematis dan teori ini sangat mudah dipahami.pesan saya semoga belajar elektro terus berkembang hingga menjadi platform yang sangat mengedukasi bagi kalangan elektro"
+        },
+        {
+          "name": "Riswandi Rukman",
+          "role": "Mahasiswa",
+          "quote": "Training ini sangat bermanfaat bagi saya, apalagi dengan mentor yang sangat luar biasa bisa menjelaskan dengan cara yang mudah dipahami"
+        },
+        {
+          "name": "Febriansyah",
+          "role": "Operator Turbin Uap",
+          "quote": "Sangat senang bisa menjadi bagian dari Belajar Elektro. Saya harap bisa terus belajar di platform Belajar Elektro untuk peningkatan karir."
+        },
+        {
+          "name": "Pequinta Alnajua Wisyah",
+          "role": "Junior Engineer",
+          "quote": "Penjelasan dari pemateri bagi saya yang pemula sudah cukup detail disertai dengan contoh pekerjaan ril dilapangan."
+        },
+        {
+          "name": "Imam Alwafi",
+          "role": "Mahasiswa",
+          "quote": "Terima kasih kepada belajar elektro karena telah mengadakan Training ini. Saya sangat senang karena ilmu tentang topik hari ini akan sangat bermanfaat buat saya."
+        }
+      ],
+      "features": []
+    },
+    "psmei2026": {
+      "count": 12,
+      "trainers": [
+        {
+          "name": "Robby Ilmawan",
+          "role": "6 years Experience as Engineer Power Plant Combine Cycle Gas Turbine",
+          "image": "/trainers/FJai-jqS3ofWN3Y3dU4tS.jpg"
+        },
+        {
+          "name": "Sultanto Hermawan Putra",
+          "role": "6 Years Experience as Electrical Engineer at Oil and Gas EPC",
+          "image": "/trainers/O-aww2sDBhP31EclajEFh.jpg"
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Rendi Yudha Frendika",
+          "role": "Mahasiswa",
+          "quote": "Kesan saya sangat menarik sekali mengikuti webinar dari belajar elektro ini, dengan pemateri yang dapat menyampaikan materi secara konsep matematis dan teori ini sangat mudah dipahami. pesan saya semoga belajar elektro terus berkembang hingga menjadi platform yang sangat mengedukasi bagi kalangan elektro"
+        },
+        {
+          "name": "Riswandi Rukman",
+          "role": "Mahasiswa",
+          "quote": "Training ini sangat bermanfaat bagi saya, apalagi dengan mentor yang sangat luar biasa bisa menjelaskan dengan cara yang mudah dipahami"
+        },
+        {
+          "name": "Febriansyah",
+          "role": "Operator Turbin Uap",
+          "quote": "Sangat senang bisa menjadi bagian dari Belajar Elektro. Saya harap bisa terus belajar di platform Belajar Elektro untuk peningkatan karir"
+        },
+        {
+          "name": "Pequinta Alnajua Wisyah",
+          "role": "Junior Engineer",
+          "quote": "Penjelasan dari pemateri bagi saya yang pemula sudah cukup detail disertai dengan contoh pekerjaan ril dilapangan"
+        },
+        {
+          "name": "Imam Alwafi",
+          "role": "Mahasiswa",
+          "quote": "Terima kasih kepada belajar elektro karena telah mengadakan training ini. Saya sangat senang karena ilmu tentang topik hari ini akan sangat bermanfaat buat saya"
+        }
+      ],
+      "features": []
+    },
+    "plc-series-apr-2026": {
+      "count": 47,
+      "trainers": [
+        {
+          "name": "Aldo Rahmad Ageng",
+          "role": "Control System Engineer",
+          "image": "/trainers/BapT1YCPymtFQFxLAhybe.jpg"
+        },
+        {
+          "name": "Muhammad Waladun S",
+          "role": "Automation Specialist",
+          "image": "/trainers/TD65koA_ucuZIEAYTONWx.jpg"
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Rendi Yudha Frendika",
+          "role": "Mahasiswa",
+          "quote": "Kesan saya sangat menarik sekali mengikuti webinar dari belajar elektro ini, dengan pemateri yang dapat menyampaikan materi secara konsep matematis dan teori ini sangat mudah dipahami. pesan saya semoga belajar elektro terus berkembang hingga menjadi platform yang sangat mengedukasi bagi kalangan elektro"
+        },
+        {
+          "name": "Riswandi Rukman",
+          "role": "Mahasiswa",
+          "quote": "Training ini sangat bermanfaat bagi saya, apalagi dengan mentor yang sangat luar biasa bisa menjelaskan dengan cara yang mudah dipahami"
+        },
+        {
+          "name": "Febriansyah",
+          "role": "Operator Turbin Uap",
+          "quote": "Sangat senang bisa menjadi bagian dari Belajar Elektro. Saya harap bisa terus belajar di platform Belajar Elektro untuk peningkatan karir"
+        },
+        {
+          "name": "Pequinta Alnajua Wisyah",
+          "role": "Junior Engineer",
+          "quote": "Penjelasan dari pemateri bagi saya yang pemula sudah cukup detail disertai dengan contoh pekerjaan ril dilapangan"
+        },
+        {
+          "name": "Imam Alwafi",
+          "role": "Mahasiswa",
+          "quote": "Terima kasih kepada belajar elektro karena telah mengadakan training ini. Saya sangat senang karena ilmu tentang topik hari ini akan sangat bermanfaat buat saya"
+        }
+      ],
+      "features": []
+    },
+    "COMTEST-BE-APR-2026": {
+      "count": 23,
+      "trainers": [
+        {
+          "name": "Nailul Falah",
+          "role": "Electrical Engineer 9+ Years Experience",
+          "image": "/trainers/-EMqlha_zfLFElFOJHouK.jpg"
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Rendi Yudha Frendika",
+          "role": "Mahasiswa",
+          "quote": "Kesan saya sangat menarik sekali mengikuti webinar dari belajar elektro ini, dengan pemateri yang dapat menyampaikan materi secara konsep matematis dan teori ini sangat mudah dipahami.pesan saya semoga belajar elektro terus berkembang hingga menjadi platform yang sangat mengedukasi bagi kalangan elektro"
+        },
+        {
+          "name": "Riswandi Rukman",
+          "role": "Mahasiswa",
+          "quote": "Training ini sangat bermanfaat bagi saya, apalagi dengan mentor yang sangat luar biasa bisa menjelaskan dengan cara yang mudah dipahami"
+        },
+        {
+          "name": "Febriansyah",
+          "role": "Operator Turbin Uap",
+          "quote": "Sangat senang bisa menjadi bagian dari Belajar Elektro. Saya harap bisa terus belajar di platform Belajar Elektro untuk peningkatan karir."
+        },
+        {
+          "name": "Pequinta Alnajua Wisyah",
+          "role": "Junior Engineer",
+          "quote": "Penjelasan dari pemateri bagi saya yang pemula sudah cukup detail disertai dengan contoh pekerjaan ril dilapangan."
+        },
+        {
+          "name": "Imam Alwafi",
+          "role": "Mahasiswa",
+          "quote": "Terima kasih kepada belajar elektro karena telah mengadakan Training ini. Saya sangat senang karena ilmu tentang topik hari ini akan sangat bermanfaat buat saya."
+        }
+      ],
+      "features": []
+    },
+    "be-ps-apr-2026": {
+      "count": 14,
+      "trainers": [
+        {
+          "name": "Ir. Riki Khomarudin",
+          "role": "8 + Years Experience As Electrical Engineer",
+          "image": "/trainers/dszg2ihGgK0Zwsb-TmRD0.jpg"
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Rendi Yudha Frendika",
+          "role": "Mahasiswa",
+          "quote": "Kesan saya sangat menarik sekali mengikuti webinar dari belajar elektro ini, dengan pemateri yang dapat menyampaikan materi secara konsep matematis dan teori ini sangat mudah dipahami.pesan saya semoga belajar elektro terus berkembang hingga menjadi platform yang sangat mengedukasi bagi kalangan elektro"
+        },
+        {
+          "name": "Riswandi Rukman",
+          "role": "Mahasiswa",
+          "quote": "Training ini sangat bermanfaat bagi saya, apalagi dengan mentor yang sangat luar biasa bisa menjelaskan dengan cara yang mudah dipahami"
+        },
+        {
+          "name": "Muhammad Aswan Hendrik Kinipulu",
+          "role": "Peserta Training",
+          "quote": "Ketika saya terlibat pada team commissioning pada sebuah project, pada saat Secondary Injection test saya mendapat nilai- nilai setting protection relay yang sudah matang / sudah jadi dari Design Engineering atau third party untuk di masukkan nilainya ke protection relay. Dengan mengikuti training ini saya menambah pengetahuan tentang bagaimana cara menghitungnya dan mensimulasikannya di ETAP program."
+        },
+        {
+          "name": "Jefri Ahmad",
+          "role": "Peserta Training",
+          "quote": "Sangat sesuai dengan kebutuhan skill di industri/ dunia kerja"
+        },
+        {
+          "name": "Muhammad Fikhri Rafianto",
+          "role": "Peserta Training",
+          "quote": "kesan saya itu senang bisa mencoba dan memahami software yang digunakan saat training yaitu ETAP, sebelumnya saya kurang memahami itu SLD(Single line diagram). alhamdullilah setelah mengikuti training ini ada wawasan baru tentang SLD dan software ETAP itu"
+        }
+      ],
+      "features": []
+    },
+    "mepcad-April2026": {
+      "count": 41,
+      "trainers": [
+        {
+          "name": "Ridwan Ramdona",
+          "role": "Electrical Drafter",
+          "image": "/trainers/V_tAqAXXwxSevtzGB_rMr.jpg"
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Okta Wirawan",
+          "role": "Peserta Training",
+          "quote": "Sangat bermanfaat. Materi yang disampaikan sangat aplikatif dan menjembatani teori kelistrikan dengan praktik penggambaran di software. Saya jadi mengerti bahwa menggambar di AutoCAD tidak hanya soal garis, tapi juga harus valid secara hitungan teknis"
+        },
+        {
+          "name": "IMAN SOLEHUDIN",
+          "role": "Peserta Training",
+          "quote": "Saya merasa bahwa dengan mengikuti training langsung mendapat pengalaman yang lebih aplikatif yang insya allah dapat membantu untuk melamar kerja melalui portofolio."
+        },
+        {
+          "name": "Aditya Ervansyah",
+          "role": "Peserta Training",
+          "quote": "Kesan yang saya rasa, terkait materi yang diberikan awalnya saya rasa cukup kompleks, namun penjabaran teknis dan detail memberikan saya kemudahan untuk memahamu flow seorang designer MEP itu seperti apa, dan saya menyadari bahwa hal kompleks ternyata dimulai dari detail kecil"
+        },
+        {
+          "name": "Rayhan Irfan Fajri",
+          "role": "Peserta Training",
+          "quote": "Kesan saya selama mengikuti training dari Belajar Elektro sangat positif. Materi yang disampaikan relevan dengan kebutuhan dunia kerja, khususnya di bidang kelistrikan dan sistem tenaga, serta disusun secara runtut dari konsep dasar hingga penerapan praktis. Penyampaian materi cukup jelas dan aplikatif, sehingga membantu saya memahami keterkaitan antara teori dan kondisi lapangan. Selain itu, contoh kasus dan pembahasan teknis yang diberikan membuat proses belajar menjadi lebih efektif dan menambah wawasan dalam menganalisis permasalahan kelistrikan secara sistematis."
+        },
+        {
+          "name": "Muhammad Shidiq Fadillah",
+          "role": "Peserta Training",
+          "quote": "seru,menarik,dan pastinya kelasnya berdaging"
+        }
+      ],
+      "features": []
+    },
+    "dp-april-2026": {
+      "count": 39,
+      "trainers": [
+        {
+          "name": "Mochamad Fi’ki Abdillah",
+          "role": "Electrical Panel Maker",
+          "image": "/trainers/6ZNrLEM8LkV_HdfqR0hJZ.jpg"
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Imanuel Pernando Pasaribu",
+          "role": "Peserta Training",
+          "quote": "pelatihannya sangat baik dan tidak kaku baik dari moderator dan yang pemateri juga cukup baik dalam penyampaian dari setiap teori\" bahkan dalam menjawab pertanyaan peserta"
+        },
+        {
+          "name": "Vijay Aditya Simbolon",
+          "role": "Peserta Training",
+          "quote": "Selalu excited, karena narasumber seperti Bapak Fiki mampu menjelaskan materi dengan pendekatan seperti dosen sehingga saya mudah untuk cepat mengerti dan menangkap setiap poin materi yang dibahas. Rekaman videonya juga tidak membosankan jika saya ulang kembali."
+        },
+        {
+          "name": "Febriansyah",
+          "role": "Operator Turbin Uap",
+          "quote": "pelatihannya sangat baik dan tidak kaku baik dari moderator dan yang pemateri juga cukup baik dalam penyampaian dari setiap teori\" bahkan dalam menjawab pertanyaan peserta"
+        },
+        {
+          "name": "Pequinta Alnajua Wisyah",
+          "role": "Junior Engineer",
+          "quote": "Penjelasan dari pemateri bagi saya yang pemula sudah cukup detail disertai dengan contoh pekerjaan ril dilapangan."
+        },
+        {
+          "name": "Firdaus Yudha Hartawan",
+          "role": "Peserta Training",
+          "quote": "Penyampaian materi sangat jelas dan dapat langsung dipraktekan."
+        }
+      ],
+      "features": []
+    },
+    "MI-BE-MAR-2026": {
+      "count": 22,
+      "trainers": [
+        {
+          "name": "Nailul Falah",
+          "role": "Electrical Engineer 9+ Years Experience",
+          "image": "/trainers/-EMqlha_zfLFElFOJHouK.jpg"
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Rendi Yudha Frendika",
+          "role": "Mahasiswa",
+          "quote": "Kesan saya sangat menarik sekali mengikuti webinar dari belajar elektro ini, dengan pemateri yang dapat menyampaikan materi secara konsep matematis dan teori ini sangat mudah dipahami.pesan saya semoga belajar elektro terus berkembang hingga menjadi platform yang sangat mengedukasi bagi kalangan elektro"
+        },
+        {
+          "name": "Riswandi Rukman",
+          "role": "Mahasiswa",
+          "quote": "Training ini sangat bermanfaat bagi saya, apalagi dengan mentor yang sangat luar biasa bisa menjelaskan dengan cara yang mudah dipahami"
+        },
+        {
+          "name": "Febriansyah",
+          "role": "Operator Turbin Uap",
+          "quote": "Sangat senang bisa menjadi bagian dari Belajar Elektro. Saya harap bisa terus belajar di platform Belajar Elektro untuk peningkatan karir."
+        },
+        {
+          "name": "Pequinta Alnajua Wisyah",
+          "role": "Junior Engineer",
+          "quote": "Penjelasan dari pemateri bagi saya yang pemula sudah cukup detail disertai dengan contoh pekerjaan ril dilapangan."
+        },
+        {
+          "name": "Imam Alwafi",
+          "role": "Mahasiswa",
+          "quote": "Terima kasih kepada belajar elektro karena telah mengadakan Training ini. Saya sangat senang karena ilmu tentang topik hari ini akan sangat bermanfaat buat saya."
+        }
+      ],
+      "features": []
+    },
+    "DIGSILENT": {
+      "count": 9,
+      "trainers": [
+        {
+          "name": "Alfi Nugraha",
+          "role": "",
+          "image": "/trainers/E1iGvt3-bPiV49_fL6TLL.jpg"
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Rendi Yudha Frendika",
+          "role": "Mahasiswa",
+          "quote": "Kesan saya sangat menarik sekali mengikuti webinar dari belajar elektro ini, dengan pemateri yang dapat menyampaikan materi secara konsep matematis dan teori ini sangat mudah dipahami.pesan saya semoga belajar elektro terus berkembang hingga menjadi platform yang sangat mengedukasi bagi kalangan elektro"
+        },
+        {
+          "name": "Riswandi Rukman",
+          "role": "Mahasiswa",
+          "quote": "Training ini sangat bermanfaat bagi saya, apalagi dengan mentor yang sangat luar biasa bisa menjelaskan dengan cara yang mudah dipahami"
+        },
+        {
+          "name": "Febriansyah",
+          "role": "Operator Turbin Uap",
+          "quote": "Sangat senang bisa menjadi bagian dari Belajar Elektro. Saya harap bisa terus belajar di platform Belajar Elektro untuk peningkatan karir."
+        },
+        {
+          "name": "Pequinta Alnajua Wisyah",
+          "role": "Junior Engineer",
+          "quote": "Penjelasan dari pemateri bagi saya yang pemula sudah cukup detail disertai dengan contoh pekerjaan ril dilapangan."
+        },
+        {
+          "name": "Imam Alwafi",
+          "role": "Mahasiswa",
+          "quote": "Terima kasih kepada belajar elektro karena telah mengadakan Training ini. Saya sangat senang karena ilmu tentang topik hari ini akan sangat bermanfaat buat saya."
+        }
+      ],
+      "features": []
+    },
+    "HELIOSCOPE-BE-FEB-2026": {
+      "count": 25,
+      "trainers": [
+        {
+          "name": "Farhan Hafiz",
+          "role": "Senior Design Engineer",
+          "image": "/trainers/7LTf26VbdI4clAJdZ40yP.jpg"
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Rendi Yudha Frendika",
+          "role": "Mahasiswa",
+          "quote": "Kesan saya sangat menarik sekali mengikuti webinar dari belajar elektro ini, dengan pemateri yang dapat menyampaikan materi secara konsep matematis dan teori ini sangat mudah dipahami.pesan saya semoga belajar elektro terus berkembang hingga menjadi platform yang sangat mengedukasi bagi kalangan elektro"
+        },
+        {
+          "name": "Riswandi Rukman",
+          "role": "Mahasiswa",
+          "quote": "Training ini sangat bermanfaat bagi saya, apalagi dengan mentor yang sangat luar biasa bisa menjelaskan dengan cara yang mudah dipahami"
+        },
+        {
+          "name": "Febriansyah",
+          "role": "Operator Turbin Uap",
+          "quote": "Sangat senang bisa menjadi bagian dari Belajar Elektro. Saya harap bisa terus belajar di platform Belajar Elektro untuk peningkatan karir."
+        },
+        {
+          "name": "Pequinta Alnajua Wisyah",
+          "role": "Junior Engineer",
+          "quote": "Penjelasan dari pemateri bagi saya yang pemula sudah cukup detail disertai dengan contoh pekerjaan ril dilapangan."
+        },
+        {
+          "name": "Imam Alwafi",
+          "role": "Mahasiswa",
+          "quote": "Terima kasih kepada belajar elektro karena telah mengadakan Training ini. Saya sangat senang karena ilmu tentang topik hari ini akan sangat bermanfaat buat saya."
+        }
+      ],
+      "features": []
+    }
+  }
+}

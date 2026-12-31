@@ -1,0 +1,70 @@
+.home{background:white}
+.home .wrap{width:min(90%,1220px)}
+.home .bar{justify-content:space-between}
+.home .bar>.contact{margin:0;padding-inline:22px}
+.links,.actions,.outline,.proof,.programs .top a,.courses a>div,.topics{display:flex;align-items:center}
+.links{gap:32px;color:#42546a;font-weight:560}
+.links a:hover,.programs .top a,.hero span:not(.proof span){color:var(--blue)}
+.about{display:grid;grid-template-columns:1.04fr 1fr;align-items:center;gap:6%;padding:60px 0}
+.hero{text-align:center;padding:64px 0}
+.hero small,.hero .actions,.hero .proof{justify-content:center}
+.hero small:after{content:'';width:30px;height:3px;background:#fe7f03;border-radius:5px}
+.home .hero p{margin-inline:auto;max-width:59ch}
+.hero .proof{text-align:left}
+.home small{display:flex;gap:10px;align-items:center;color:var(--blue);font-size:12px}
+.home small:before{content:'';width:30px;height:3px;background:#fe7f03;border-radius:5px}
+.hero h1{font-size:clamp(48px,5vw,74px);line-height:1.06;letter-spacing:-.055em;font-weight:760;margin:22px 0}
+.hero h1 span{display:block;color:var(--blue)}
+.home p{color:#53667c;font-size:clamp(16px,1.3vw,18px);line-height:1.7;max-width:52ch;margin:16px 0}
+.about>img{width:100%;object-fit:cover;object-position:30% center;border-radius:26px}
+.actions{gap:14px;margin:30px 0;flex-wrap:wrap}
+.actions a{height:48px;gap:10px;padding:0 20px;font-weight:610;font-size:14px}
+.outline{border:1px solid #d8e0eb;box-shadow:0 2px 3px #192a400c;border-radius:11px}
+.outline:hover,.topics a:hover{background:#eaf4ff}
+.proof{gap:14px;font-size:13px;color:#526379}
+.proof b{color:#192a40}
+.proof img,.courses img{object-fit:cover;border-radius:50%}
+.proof img{border:2px solid white;width:40px;height:40px}
+.proof img+img{margin-left:-10px}
+.programs{padding:46px 0 54px;background:#f5f8fc}
+.home h2{font-size:clamp(26px,2.4vw,36px);letter-spacing:-.04em}
+.programs .top a{gap:8px;font-weight:600}
+.courses{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.courses a{padding:24px;display:flex;flex-direction:column}
+.courses a:hover{transform:translateY(-3px);box-shadow:0 8px 18px #20395712}
+.courses a>div{gap:10px;font-size:13px;font-weight:570}
+.courses a>div:first-child{color:var(--blue)}
+.courses svg:last-child{margin-left:auto}
+.courses h3{font-size:19px;letter-spacing:-.5px;line-height:1.4;margin:20px 0 26px;flex:1}
+.about>img{height:340px}
+.about h2{margin-top:14px}
+.topics{gap:8px;flex-wrap:wrap}
+.topics a{color:var(--blue);font-size:13px;border:1px solid #d9e5f1;padding:7px 12px;border-radius:20px}
+#testimoni h2{margin:14px 0 26px}
+#testimoni figure{margin:0;padding:26px;display:flex;flex-direction:column;gap:22px}
+#testimoni figure:before{content:"";width:34px;height:3px;background:#fe7f03;border-radius:4px}
+#testimoni blockquote{margin:0;flex:1;font-size:16px;line-height:1.7;color:#354961}
+#testimoni figcaption{display:flex;align-items:center;gap:12px}
+#testimoni figcaption span{background:#e8f3ff;color:#27679e;border-radius:50%;width:42px;height:42px;display:grid;place-items:center;font-weight:650}
+.siteFooter{display:block;margin:0;padding:48px 0 24px;color:#53667c;font-size:14px}
+.footerLinks{display:grid;grid-template-columns:1.6fr repeat(3,1fr);gap:32px;padding-bottom:36px}
+.footerLinks>div{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.footerLinks strong{color:#192a40}
+.footerLinks a{display:flex;align-items:center;gap:5px}
+.footerLinks a:hover{color:var(--blue);text-decoration:underline}
+.home .footerLinks p{margin:0;max-width:32ch;font-size:14px}
+.copyright{border-top:1px solid var(--line);padding-top:22px;font-size:13px}
+@media(max-width:950px){
+  .links{gap:15px;font-size:13px}.links a:last-child{display:none}
+  .hero,.about{gap:4%}.actions a{font-size:13px;padding:0 12px}
+  .courses{gap:12px}.courses a{padding:17px}
+}
+@media(max-width:760px){
+  .links{display:none}.hero,.about,.courses{grid-template-columns:1fr;gap:24px}
+  .hero,.about,.programs{padding:34px 0}.hero h1{font-size:clamp(37px,9.8vw,55px)}
+  .about>img{height:280px}.actions{gap:9px;margin:23px 0}
+  .footerLinks{grid-template-columns:1fr 1fr;gap:24px 12px}
+  .footerLinks>div:first-child,.footerLinks>div:last-child{grid-column:1/-1}
+  .actions a{font-size:12px;padding:0 10px;gap:6px;height:44px}
+  .about>img{order:2}.programs .top a{font-size:12px}
+}
